@@ -15,7 +15,7 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
 
 **3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte (désolé j'ai pas trouvé comment vous mettre le code direct donc faudra recopier miskine):
 
-![dsl miskin](https://i.imgur.com/4woUpz5.png)
+![dsl miskin](https://i.imgur.com/a0eRoLr.png)
 
-**4.** Voila vous pouvez utiliser Bootstrap c'est bien.
+**4.** Voila vous pouvez utiliser Bootstrap c'est bien. Maintenant faut savoir l'utiliser donc go 
 
