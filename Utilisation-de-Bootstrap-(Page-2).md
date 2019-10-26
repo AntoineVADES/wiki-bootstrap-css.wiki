@@ -20,6 +20,12 @@ Vous pouvez lire tout le délire sur la page c'est bien expliqué et vous avez p
 
 Quelle chance bootstrap en propose un (dans components/forms vous pouvez utiliser la fonction search du site si vous trouvez pas). Vous lisez le délire et hop un formulaire.
 
+# Pourquoi allier Bootstrap et une autre feuille de style CSS ?
+Comme vous l'avez vu sur le bouton par exemple, il n'y a que certaines couleurs proposées par bootstrap. C'est là que vous pouvez utiliser votre propre feuille de style pour modifier la couleur de celui-ci ainsi que tout ce que vous voulez.
+
+
+
+
 Bref vous avez compris comment ça marche au moins à peu près (sinon dites le moi).
 Maintenant [comment on va fonctionner.](https://github.com/AntoineVADES/wiki-bootstrap-css/wiki/Fonctionnement-dans-le-projet)
 
