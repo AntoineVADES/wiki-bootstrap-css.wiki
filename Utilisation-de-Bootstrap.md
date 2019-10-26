@@ -21,7 +21,7 @@ Vous pouvez lire tout le délire sur la page c'est bien expliqué et vous avez p
 Quelle chance bootstrap en propose un (dans components/forms vous pouvez utiliser la fonction search du site si vous trouvez pas). Vous lisez le délire et hop un formulaire.
 
 Bref vous avez compris comment ça marche au moins à peu près (sinon dites le moi).
-Maintenant 
+Maintenant [comment on va fonctionner.](https://github.com/AntoineVADES/wiki-bootstrap-css/wiki/Fonctionnement-dans-le-projet)
 
 
 
