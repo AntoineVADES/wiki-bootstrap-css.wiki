@@ -17,5 +17,5 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
 
 ![dsl miskin](https://i.imgur.com/a0eRoLr.png)
 
-**4.** Voila vous pouvez utiliser Bootstrap c'est bien. Maintenant faut savoir l'utiliser donc go 
+**4.** Voila vous pouvez utiliser Bootstrap c'est bien. Maintenant faut savoir l'utiliser donc go [deuxième page](https://github.com/AntoineVADES/wiki-bootstrap-css/wiki/Utilisation-de-Bootstrap)
 
