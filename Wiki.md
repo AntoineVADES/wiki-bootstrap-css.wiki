@@ -17,4 +17,5 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
 
 ![dsl miskin](https://i.imgur.com/4woUpz5.png)
 
+**4.** Voila vous pouvez utiliser Bootstrap c'est bien.
 
