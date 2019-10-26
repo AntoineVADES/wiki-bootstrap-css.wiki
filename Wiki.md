@@ -3,13 +3,18 @@ Déjà regardez [ce tuto](https://www.youtube.com/watch?v=gm2RCfjXS3s) qui expli
 
 ## Ce qu'il faut retenir
 (au cas ou vous avez la flemme de regarder le tuto)
-1. Vous téléchargez [bootstrap](https://getbootstrap.com/docs/4.3/getting-started/download/) en cliquant sur download ici:
+**1.** Vous téléchargez [bootstrap](https://getbootstrap.com/docs/4.3/getting-started/download/) en cliquant sur download ici:
 
 ![regarde pas ici bouffon](https://i.imgur.com/6eV4PdY.png)
 
-2. Vous dézipper l'archive, et dans le dossier de votre page html vous créez si c'est pas déjà fait un dossier css (vous pouvez faire un dossier js aussi ça pourra servir):
+**2.** Vous dézipper l'archive, et dans le dossier de votre page html vous créez si c'est pas déjà fait un dossier css dans lequel vous mettez bootstrap.min.css que vous arriverez a trouver tout seul j'en suis sur (vous pouvez faire un dossier js aussi ça pourra servir).
+Vous créez au passage une page css "style.css" ou autrement comme vous voulez mais faut assumer après:
 
 ![tema le nom du dossier hahahaahhahaha](https://i.imgur.com/le2A0n0.png)
+![jsais meme pas si vous pourrez voir ces balises](https://i.imgur.com/fBiDWHN.png)
 
+**3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte (désolé j'ai pas trouvé comment vous mettre le code direct donc faudra recopier miskine):
+
+![dsl miskin](https://i.imgur.com/4woUpz5.png)
 
 
